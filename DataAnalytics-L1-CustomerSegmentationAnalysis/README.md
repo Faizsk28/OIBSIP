@@ -1,4 +1,4 @@
-# Customer Segmentation Analysis using Python
+# Customer Segmentation Analysis
 
 ## 1. Project Overview
 
